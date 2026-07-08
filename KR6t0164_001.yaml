@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0164/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 真言宗未決文沙門德一撰第一結集者疑第二經處疑第三即身成佛疑第四五智疑第五決定二乘疑第六開示悟入疑第七菩薩十地疑第八梵字疑第九毗盧舍那佛疑第十經卷數疑第十一鐵塔疑
+  hash: sha256:e6b7084f27d5f23bc05ea550e3bcef9fa941f243daf95c6eb9f4deabead12ff1
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0164_T_001-0862c17.h.1, level: 2, head_text: 眞言宗未決文}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0164_T_001-0862c17.h.1}
+metadata:
+  title: 眞言宗未決文
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0164.xml
+hash: sha256:1cc08efe53fcd04635f1cd50402100327f40454cc663d2f045cae380703b7072
